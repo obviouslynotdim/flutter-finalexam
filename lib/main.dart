@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-
 import 'models/restaurant.dart';
 import 'models/restaurant_type.dart';
 import 'ui/screens/restaurants_view.dart';
